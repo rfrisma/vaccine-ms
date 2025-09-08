@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Vaccine Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="logo">
+            <h2>Animal<span>Vax</span></h2>
+            <button id="toggleBtn"><i class="fas fa-bars"></i></button>
+        </div>
+        <ul>
+            <li class="active"><a href="#"><i class="fas fa-home"></i> <span>Home</span></a></li>
+            <li><a href="#"><i class="fas fa-dog"></i> <span>Animals</span></a></li>
+            <li><a href="#"><i class="fas fa-syringe"></i> <span>Vaccines</span></a></li>
+            <li><a href="#"><i class="fas fa-calendar-check"></i> <span>Appointments</span></a></li>
+            <li><a href="#"><i class="fas fa-chart-pie"></i> <span>Reports</span></a></li>
+            <li><a href="#"><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+        <header>
+            <h1>Animal Vaccine Dashboard</h1>
+            <button id="darkModeBtn"><i class="fas fa-moon"></i> Dark Mode</button>
+        </header>
+
+        <!-- Stat Cards -->
+        <div class="cards">
+            <div class="card" id="animalsCard">
+                <h3>Total Animals</h3>
+                <p id="animalsCount">0</p>
+            </div>
+            <div class="card" id="vaccinesCard">
+                <h3>Total Vaccines</h3>
+                <p id="vaccinesCount">0</p>
+            </div>
+            <div class="card" id="appointmentsCard">
+                <h3>Appointments Today</h3>
+                <p id="appointmentsCount">0</p>
+            </div>
+            <div class="card" id="administeredCard">
+                <h3>Vaccines Administered</h3>
+                <p id="administeredCount">0</p>
+            </div>
+        </div>
+
+        <!-- Charts -->
+        <div class="charts">
+            <div class="chart-container">
+                <h3>Vaccine Distribution</h3>
+                <canvas id="vaccineChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h3>Appointments This Week</h3>
+                <canvas id="appointmentsChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
